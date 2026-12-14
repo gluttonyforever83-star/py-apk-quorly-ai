@@ -18,7 +18,6 @@ android.sdk_path = /home/runner/.buildozer/android/platform/android-sdk
 android.skip_update = True
 android.numeric_version = __VC__
 android.release_artifact = apk
-icon.filename = %(source.dir)s/_app_icon.png
 
 [buildozer]
 log_level = 2
